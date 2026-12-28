@@ -35,7 +35,6 @@ htmlcov/
 secrets.json
 
 # --- Данные и артефакты ---
-data/
 *.csv
 *.parquet
 *.sqlite
